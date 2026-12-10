@@ -1,0 +1,71 @@
+@model AccountDetailsViewModel
+@{
+    var account = Model.Account;
+    ViewData["Title"] = account.OwnerName;
+}
+
+<section class="page-head">
+    <div class="wrap">
+        <p class="total-label">@(account.Type == AccountType.Savings ? "Savings account" : "Current account") · @account.OwnerName</p>
+        <p class="total">@MoneyFormatter.Format(account.BalanceMinor, account.Currency)</p>
+        <p class="iban-line">
+            <span class="account-iban">@account.Iban</span>
+            <button type="button" class="btn btn-quiet btn-small" data-copy="@account.Iban">Copy IBAN</button>
+        </p>
+    </div>
+</section>
+
+<div class="wrap">
+    <div class="actions-row">
+        <form class="panel form inline-form" asp-action="Deposit" asp-route-id="@account.Id" method="post">
+            <h2>Add sandbox money</h2>
+            <div class="field">
+                <label for="amount">Amount (EUR)</label>
+                <input id="amount" name="amount" inputmode="decimal" autocomplete="off" placeholder="100.00" required />
+            </div>
+            <div class="field">
+                <label for="reference">Reference</label>
+                <input id="reference" name="reference" maxlength="140" placeholder="Optional" />
+            </div>
+            <button class="btn" type="submit">Add money</button>
+        </form>
+
+        <div class="panel">
+            <h2>Send money</h2>
+            <p>Pay another Verdant account from this one.</p>
+            <a class="btn" asp-controller="Transfers" asp-action="New" asp-route-from="@account.Id">Send money</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">Ledger</h2>
+    @if (Model.Entries.Count == 0)
+    {
+        <p class="muted">No entries yet. Add sandbox money to post the first one.</p>
+    }
+    else
+    {
+        <div class="table-scroll">
+            <table class="ledger-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Reference</th>
+                        <th scope="col" class="num">Debit</th>
+                        <th scope="col" class="num">Credit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var entry in Model.Entries)
+                    {
+                        <tr>
+                            <td>@entry.PostedAt.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</td>
+                            <td>@entry.Reference</td>
+                            <td class="num amount-debit">@(entry.Direction == EntryDirection.Debit ? MoneyFormatter.Format(entry.AmountMinor, account.Currency) : "")</td>
+                            <td class="num amount-credit">@(entry.Direction == EntryDirection.Credit ? MoneyFormatter.Format(entry.AmountMinor, account.Currency) : "")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

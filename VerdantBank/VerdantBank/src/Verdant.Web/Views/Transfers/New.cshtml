@@ -1,0 +1,64 @@
+@model TransferViewModel
+@{
+    ViewData["Title"] = "Send money";
+}
+
+<section class="page-head">
+    <div class="wrap">
+        <h1>Send money</h1>
+        <p class="lead-small">Between Verdant accounts, instantly. Each payment is posted as a matching debit and credit.</p>
+    </div>
+</section>
+
+<div class="wrap narrow">
+    @if (Model.Accounts.Count < 2)
+    {
+        <div class="empty">
+            <img src="~/img/empty.svg" alt="" width="220" height="160" />
+            <h2>You need two accounts to send money</h2>
+            <p>Open another account, then come back.</p>
+            <a class="btn" asp-controller="Accounts" asp-action="Open">Open an account</a>
+        </div>
+    }
+    else
+    {
+        <form class="panel form" asp-action="New" method="post">
+            <div asp-validation-summary="ModelOnly" class="alert alert-error" role="alert"></div>
+            <input type="hidden" asp-for="IdempotencyKey" />
+
+            <div class="field">
+                <label for="FromAccountId">From</label>
+                <select id="FromAccountId" name="FromAccountId">
+                    @foreach (var a in Model.Accounts)
+                    {
+                        <option value="@a.Id" selected="@(a.Id == Model.FromAccountId)">@a.OwnerName · @a.Iban · @MoneyFormatter.Format(a.BalanceMinor, a.Currency)</option>
+                    }
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="ToAccountId">To</label>
+                <select id="ToAccountId" name="ToAccountId">
+                    @foreach (var a in Model.Accounts)
+                    {
+                        <option value="@a.Id" selected="@(a.Id == Model.ToAccountId)">@a.OwnerName · @a.Iban</option>
+                    }
+                </select>
+            </div>
+
+            <div class="field">
+                <label asp-for="Amount">Amount (EUR)</label>
+                <input asp-for="Amount" inputmode="decimal" autocomplete="off" placeholder="25.00" />
+                <span class="field-error" asp-validation-for="Amount"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="Reference">Reference</label>
+                <input asp-for="Reference" placeholder="Optional" />
+                <span class="field-error" asp-validation-for="Reference"></span>
+            </div>
+
+            <button class="btn" type="submit">Send money</button>
+        </form>
+    }
+</div>

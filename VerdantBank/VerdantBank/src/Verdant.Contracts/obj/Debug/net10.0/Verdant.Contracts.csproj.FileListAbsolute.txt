@@ -1,0 +1,12 @@
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\bin\Debug\net10.0\Verdant.Contracts.deps.json
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\bin\Debug\net10.0\Verdant.Contracts.dll
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\bin\Debug\net10.0\Verdant.Contracts.pdb
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.AssemblyInfoInputs.cache
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.AssemblyInfo.cs
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.dll
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\refint\Verdant.Contracts.dll
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant.Contracts.pdb
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\ref\Verdant.Contracts.dll
+C:\Users\igmut\Downloads\VerdantBank\VerdantBank\src\Verdant.Contracts\obj\Debug\net10.0\Verdant..4B3CBC97.Up2Date

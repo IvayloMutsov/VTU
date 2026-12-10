@@ -1,0 +1,194 @@
+/* Verdant Bank — green like money.
+   Forest for trust, leaf green for action, gold only where money itself appears. */
+
+:root {
+    --forest: #0a3b2a;
+    --deep: #0e5a36;
+    --leaf: #138a4b;
+    --leaf-hover: #0f7840;
+    --mint: #e4f2e8;
+    --paper: #f3f8f4;
+    --line: #cfe3d6;
+    --ink: #11251c;
+    --muted: #4f6d5e;
+    --gold: #c9a227;
+    --debit: #8a2f2f;
+    --white: #ffffff;
+
+    --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+    --radius-lg: 18px;
+    --radius-md: 10px;
+    --radius-sm: 6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+main { flex: 1; padding-bottom: 4rem; }
+
+img { max-width: 100%; height: auto; }
+
+a { color: var(--leaf); }
+a:hover { color: var(--forest); }
+
+h1, h2, h3 {
+    font-family: var(--font-display);
+    color: var(--forest);
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+}
+h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 700; }
+h3 { font-size: 1.2rem; font-weight: 700; }
+p { margin: 0 0 1rem; max-width: 62ch; }
+
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+.narrow { width: min(640px, 100% - 2.5rem); }
+
+.skip-link {
+    position: absolute; left: -999px; top: 0;
+    background: var(--forest); color: var(--white); padding: 0.6rem 1rem; z-index: 10;
+}
+.skip-link:focus { left: 0; }
+
+/* ---------- header ---------- */
+.site-header { background: var(--white); border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.9rem; }
+.brand { display: inline-flex; line-height: 0; }
+.nav { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.nav a:not(.btn) { color: var(--forest); text-decoration: none; font-weight: 600; padding-block: 0.25rem; border-bottom: 2px solid transparent; }
+.nav a:not(.btn):hover { border-bottom-color: var(--leaf); }
+
+/* ---------- buttons ---------- */
+.btn {
+    display: inline-block;
+    font: inherit; font-weight: 600;
+    background: var(--leaf); color: var(--white);
+    border: 2px solid var(--leaf); border-radius: var(--radius-md);
+    padding: 0.7rem 1.35rem; cursor: pointer; text-decoration: none; text-align: center;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover { background: var(--leaf-hover); border-color: var(--leaf-hover); color: var(--white); }
+.btn-quiet { background: transparent; color: var(--forest); border-color: var(--line); }
+.btn-quiet:hover { background: var(--mint); border-color: var(--leaf); color: var(--forest); }
+.btn-small { padding: 0.4rem 0.9rem; font-size: 0.92rem; }
+
+/* ---------- hero (the one memorable moment: the card and the balanced ledger slip) ---------- */
+.hero { background: linear-gradient(180deg, var(--mint) 0%, var(--paper) 100%); padding: 3.5rem 0 2rem; }
+.hero-inner { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 2.5rem; }
+.hero-copy .lead { font-size: 1.15rem; color: var(--ink); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.hero-art { width: 100%; height: auto; }
+
+/* ---------- features ---------- */
+.features { padding: 3rem 0 1rem; }
+.feature-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 1.5rem; }
+.feature p { color: var(--muted); font-size: 0.97rem; }
+.feature img { margin-bottom: 0.75rem; }
+
+/* ---------- page heads ---------- */
+.page-head { background: var(--forest); color: var(--white); padding: 2.25rem 0 2rem; margin-bottom: 2rem; }
+.page-head h1 { color: var(--white); font-size: clamp(1.8rem, 3.4vw, 2.5rem); }
+.page-head .lead-small { color: #cfe9da; margin: 0; }
+.total-label { color: #9ed9b4; margin: 0.25rem 0 0; font-size: 0.95rem; }
+.total { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 700; margin: 0; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.iban-line { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin: 0.75rem 0 0; }
+.page-head .btn-quiet { color: var(--white); border-color: rgba(255, 255, 255, 0.35); }
+.page-head .btn-quiet:hover { background: rgba(255, 255, 255, 0.12); border-color: var(--white); color: var(--white); }
+
+/* ---------- account cards ---------- */
+.account-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
+.account-card {
+    display: grid; gap: 0.15rem;
+    padding: 1.4rem 1.5rem;
+    background: var(--white) url("../img/guilloche.svg") no-repeat right -40px center / 320px auto;
+    border: 1px solid var(--line); border-left: 6px solid var(--leaf);
+    border-radius: var(--radius-lg);
+    color: var(--ink); text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.account-card:hover { border-left-color: var(--gold); transform: translateY(-2px); color: var(--ink); }
+.account-kind { color: var(--muted); font-size: 0.9rem; }
+.account-owner { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--forest); }
+.account-iban { font-family: Consolas, "Courier New", monospace; font-size: 0.9rem; color: var(--muted); letter-spacing: 0.04em; }
+.page-head .account-iban { color: #cfe9da; font-size: 1rem; }
+.account-balance { margin-top: 0.8rem; font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; color: var(--deep); font-variant-numeric: tabular-nums; }
+
+/* ---------- panels and forms ---------- */
+.panel { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.5rem; }
+.panel h2 { font-size: 1.3rem; }
+.actions-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.25rem; margin-bottom: 2.5rem; }
+.form { display: grid; gap: 1.1rem; }
+.field { display: grid; gap: 0.35rem; }
+.field label { font-weight: 600; color: var(--forest); }
+.field input, .field select {
+    font: inherit; color: var(--ink); background: var(--white);
+    border: 1.5px solid var(--line); border-radius: var(--radius-sm);
+    padding: 0.65rem 0.8rem; width: 100%;
+}
+.field input:focus, .field select:focus { border-color: var(--leaf); outline: 3px solid rgba(19, 138, 75, 0.25); outline-offset: 0; }
+.field-error { color: var(--debit); font-size: 0.92rem; }
+.field-error:empty { display: none; }
+.form .btn { justify-self: start; }
+
+/* ---------- alerts ---------- */
+.alert { border-radius: var(--radius-md); padding: 0.85rem 1.1rem; margin: 1.25rem 0; border: 1px solid; }
+.alert-success { background: var(--mint); border-color: var(--leaf); color: var(--forest); }
+.alert-error { background: #fbeeee; border-color: var(--debit); color: var(--debit); }
+.alert-error:empty, .validation-summary-valid { display: none; }
+
+/* ---------- ledger table ---------- */
+.section-title { margin-top: 0.5rem; }
+.muted { color: var(--muted); }
+.table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); }
+.ledger-table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.ledger-table th, .ledger-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--line); }
+.ledger-table thead th { background: var(--mint); color: var(--forest); font-weight: 700; }
+.ledger-table tbody tr:last-child td { border-bottom: 0; }
+.ledger-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.amount-debit { color: var(--debit); }
+.amount-credit { color: var(--leaf); font-weight: 600; }
+
+/* ---------- empty state ---------- */
+.empty { text-align: center; padding: 2.5rem 1rem; }
+.empty p { margin-inline: auto; color: var(--muted); }
+
+/* ---------- footer ---------- */
+.site-footer { background: var(--forest); color: #cfe9da; padding: 2rem 0; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.footer-inner p { margin: 0; font-size: 0.92rem; max-width: 52ch; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-art { order: -1; max-width: 480px; margin-inline: auto; }
+    .feature-grid { grid-template-columns: repeat(2, 1fr); }
+    .actions-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+    .feature-grid { grid-template-columns: 1fr; }
+    .nav { gap: 0.9rem; }
+    .header-inner { flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    .account-card:hover { transform: none; }
+}

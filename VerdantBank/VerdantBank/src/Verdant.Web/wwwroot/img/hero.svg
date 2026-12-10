@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img">
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16A057"/><stop offset="0.55" stop-color="#0E5A36"/><stop offset="1" stop-color="#0A3B2A"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0D67E"/><stop offset="1" stop-color="#B8921F"/></linearGradient>
+  <clipPath id="cardclip"><rect width="340" height="214" rx="20"/></clipPath>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0A3B2A" flood-opacity="0.22"/></filter>
+</defs>
+<ellipse cx="320" cy="410" rx="260" ry="16" fill="#0A3B2A" opacity="0.07"/>
+
+<g transform="translate(372 120) rotate(3 125 125)" filter="url(#soft)">
+  <rect width="250" height="250" rx="10" fill="#FFFFFF" stroke="#CFE3D6"/>
+  <path d="M0 14 H250" stroke="#CFE3D6" stroke-dasharray="3 5"/>
+  <text x="20" y="44" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="20" font-weight="700" fill="#0A3B2A">Transfer posted</text>
+  <text x="20" y="64" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#5B7A6A">Rent share</text>
+  <path d="M20 78 H230" stroke="#E1ECE5"/>
+  <text x="20" y="108" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#11251C">Maria Ivanova</text>
+  <text x="20" y="126" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#5B7A6A">Debit</text>
+  <text x="230" y="112" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="18" font-weight="700" fill="#8A2F2F">−120,00 €</text>
+  <text x="20" y="162" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#11251C">Georgi Dimitrov</text>
+  <text x="20" y="180" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#5B7A6A">Credit</text>
+  <text x="230" y="166" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="18" font-weight="700" fill="#138A4B">+120,00 €</text>
+  <path d="M20 198 H230" stroke="#0A3B2A" stroke-dasharray="4 4"/>
+  <circle cx="30" cy="224" r="9" fill="#138A4B"/>
+  <path d="M25.5 224.2 L28.7 227.4 L34.6 221" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="229" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#11251C">Books balance</text>
+  <text x="230" y="229" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="17" font-weight="700" fill="#0A3B2A">0,00 €</text>
+</g>
+
+<g transform="translate(16 40) rotate(-5 170 107)" filter="url(#soft)">
+  <rect width="340" height="214" rx="20" fill="url(#card)"/>
+  <g clip-path="url(#cardclip)">
+    <g fill="none" stroke="#9ED9B4" stroke-opacity="0.32" stroke-width="0.8">
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(0.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(5.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(10.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(15.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(20.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(25.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(30.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(35.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(40.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(45.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(50.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(55.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(60.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(65.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(70.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(75.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(80.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(85.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(90.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(95.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(100.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(105.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(110.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(115.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(120.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(125.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(130.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(135.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(140.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(145.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(150.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(155.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(160.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(165.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(170.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="130" ry="50" transform="rotate(175.0 250 110)"/>
+</g>
+    <g fill="none" stroke="#E6C766" stroke-opacity="0.3" stroke-width="0.8">
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(0.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(7.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(15.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(22.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(30.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(37.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(45.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(52.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(60.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(67.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(75.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(82.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(90.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(97.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(105.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(112.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(120.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(127.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(135.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(142.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(150.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(157.5 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(165.0 250 110)"/>
+<ellipse cx="250" cy="110" rx="92" ry="34" transform="rotate(172.5 250 110)"/>
+</g>
+    <circle cx="250" cy="110" r="150" fill="none" stroke="#9ED9B4" stroke-opacity="0.15"/>
+  </g>
+  <g transform="translate(24 24) scale(0.4375)"><circle cx="32" cy="32" r="32" fill="#E4F2E8"/><path d="M32 11 C46 18 51 33 32 54 C13 33 18 18 32 11 Z" fill="#0E5A36"/><path d="M32 20 V47" stroke="#E4F2E8" stroke-width="2.6" stroke-linecap="round"/><path d="M32 33 L40 26 M32 40 L24 34" stroke="#E4F2E8" stroke-width="2.2" stroke-linecap="round"/><circle cx="48" cy="16" r="5.5" fill="#C9A227"/></g>
+  <text x="60" y="45" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="20" font-weight="700" fill="#FFFFFF">Verdant</text>
+  <rect x="24" y="84" width="46" height="34" rx="7" fill="url(#gold)"/>
+  <path d="M24 101 H70 M42 84 V118 M52 84 V118" stroke="#8A6A10" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+  <text x="24" y="158" font-family="'Consolas','Courier New',monospace" font-size="15" letter-spacing="1.5" fill="#F2FAF5">BG87 VRDN 9200 1000 0000 01</text>
+  <text x="24" y="190" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" letter-spacing="2" fill="#BFE5CE">MARIA IVANOVA</text>
+</g>
+
+<g transform="translate(150 372)">
+  <circle r="44" fill="url(#gold)"/>
+  <circle r="35" fill="none" stroke="#8A6A10" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="2 4"/>
+  <text y="14" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="42" font-weight="700" fill="#7A5D0C">€</text>
+</g>
+</svg>

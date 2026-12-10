@@ -1,0 +1,45 @@
+@model DashboardViewModel
+@{
+    ViewData["Title"] = "Accounts";
+}
+
+<section class="page-head">
+    <div class="wrap">
+        <h1>Your accounts</h1>
+        @if (Model.Accounts.Count > 0)
+        {
+            <p class="total-label">Total across all accounts</p>
+            <p class="total">@MoneyFormatter.Format(Model.TotalMinor)</p>
+        }
+    </div>
+</section>
+
+<div class="wrap">
+    @if (Model.Error is not null)
+    {
+        <div class="alert alert-error" role="alert">@Model.Error</div>
+    }
+    else if (Model.Accounts.Count == 0)
+    {
+        <div class="empty">
+            <img src="~/img/empty.svg" alt="" width="220" height="160" />
+            <h2>No accounts yet</h2>
+            <p>Open your first account, then add sandbox money to try a transfer.</p>
+            <a class="btn" asp-action="Open">Open an account</a>
+        </div>
+    }
+    else
+    {
+        <div class="account-grid">
+            @foreach (var account in Model.Accounts)
+            {
+                <a class="account-card" asp-action="Details" asp-route-id="@account.Id">
+                    <span class="account-kind">@(account.Type == AccountType.Savings ? "Savings account" : "Current account")</span>
+                    <span class="account-owner">@account.OwnerName</span>
+                    <span class="account-iban">@account.Iban</span>
+                    <span class="account-balance">@MoneyFormatter.Format(account.BalanceMinor, account.Currency)</span>
+                </a>
+            }
+        </div>
+    }
+</div>

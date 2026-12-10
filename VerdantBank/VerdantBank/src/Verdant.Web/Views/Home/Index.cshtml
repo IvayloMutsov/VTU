@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Money that adds up";
+}
+
+<section class="hero">
+    <div class="wrap hero-inner">
+        <div class="hero-copy">
+            <h1>Every cent has a place to come from and a place to go.</h1>
+            <p class="lead">
+                Verdant records each transfer twice, once as a debit and once as a credit, so the books always add up to zero.
+                Open an account, move money and watch the ledger keep its promise.
+            </p>
+            <div class="hero-actions">
+                <a class="btn" asp-controller="Accounts" asp-action="Open">Open an account</a>
+                <a class="btn btn-quiet" asp-controller="Accounts" asp-action="Index">See the demo accounts</a>
+            </div>
+        </div>
+        <img class="hero-art" src="~/img/hero.svg" alt="A green Verdant bank card beside a ledger slip showing a debit of 120,00 € and a credit of 120,00 € that net to zero." width="640" height="440" />
+    </div>
+</section>
+
+<section class="features">
+    <div class="wrap">
+        <h2>Built so the numbers can be trusted</h2>
+        <div class="feature-grid">
+            <article class="feature">
+                <img src="~/img/icon-ledger.svg" alt="" width="48" height="48" />
+                <h3>Double-entry ledger</h3>
+                <p>Balances are never typed in. They are recalculated from every entry ever posted.</p>
+            </article>
+            <article class="feature">
+                <img src="~/img/icon-transfer.svg" alt="" width="48" height="48" />
+                <h3>All-or-nothing transfers</h3>
+                <p>A payment either completes fully or leaves no trace. Overdrafts are refused.</p>
+            </article>
+            <article class="feature">
+                <img src="~/img/icon-repeat.svg" alt="" width="48" height="48" />
+                <h3>Send twice, pay once</h3>
+                <p>Every payment carries a unique key, so a double click or a retry never charges twice.</p>
+            </article>
+            <article class="feature">
+                <img src="~/img/icon-shield.svg" alt="" width="48" height="48" />
+                <h3>A record that never changes</h3>
+                <p>Entries are only ever added. Mistakes are corrected with new entries, not edits.</p>
+            </article>
+        </div>
+    </div>
+</section>

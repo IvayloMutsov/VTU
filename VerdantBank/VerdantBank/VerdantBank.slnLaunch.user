@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\Verdant.Api\\Verdant.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Verdant.Web\\Verdant.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

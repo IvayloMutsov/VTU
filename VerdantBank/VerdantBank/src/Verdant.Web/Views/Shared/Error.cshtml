@@ -1,0 +1,12 @@
+@{
+    ViewData["Title"] = "Something went wrong";
+}
+
+<div class="wrap narrow">
+    <div class="empty">
+        <img src="~/img/empty.svg" alt="" width="220" height="160" />
+        <h1>Something went wrong</h1>
+        <p>The banking service did not answer as expected. Check that Verdant.Api is running, then try again.</p>
+        <a class="btn" asp-controller="Accounts" asp-action="Index">Back to accounts</a>
+    </div>
+</div>

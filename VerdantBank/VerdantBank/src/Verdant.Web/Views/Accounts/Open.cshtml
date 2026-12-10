@@ -1,0 +1,33 @@
+@model OpenAccountViewModel
+@{
+    ViewData["Title"] = "Open an account";
+}
+
+<section class="page-head">
+    <div class="wrap">
+        <h1>Open an account</h1>
+        <p class="lead-small">It takes a name and a choice of account. There is no paperwork because there is no real money.</p>
+    </div>
+</section>
+
+<div class="wrap narrow">
+    <form class="panel form" asp-action="Open" method="post">
+        <div asp-validation-summary="ModelOnly" class="alert alert-error" role="alert"></div>
+
+        <div class="field">
+            <label asp-for="OwnerName">Account holder</label>
+            <input asp-for="OwnerName" autocomplete="name" />
+            <span class="field-error" asp-validation-for="OwnerName"></span>
+        </div>
+
+        <div class="field">
+            <label asp-for="Type">Account type</label>
+            <select asp-for="Type">
+                <option value="@AccountType.Current">Current account</option>
+                <option value="@AccountType.Savings">Savings account</option>
+            </select>
+        </div>
+
+        <button class="btn" type="submit">Open account</button>
+    </form>
+</div>
